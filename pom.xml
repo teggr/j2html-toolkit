@@ -17,7 +17,7 @@
 
         <!-- build props -->
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-        <maven.compiler.release>17</maven.compiler.release>
+        <maven.compiler.release>21</maven.compiler.release>
 
         <!-- version props -->
         <j2html.version>1.6.0</j2html.version>
@@ -130,8 +130,8 @@
                         <configuration>
                             <rules>
                                 <requireJavaVersion>
-                                    <version>[17,)</version>
-                                    <message>JDK 17 or newer is required to build this repository.</message>
+                                    <version>[21,)</version>
+                                    <message>JDK 21 or newer is required to build this repository.</message>
                                 </requireJavaVersion>
                             </rules>
                         </configuration>

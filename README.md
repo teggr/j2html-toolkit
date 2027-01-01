@@ -115,11 +115,11 @@ The examples webapp is the end-to-end integration surface for Spring Boot, j2htm
 ./mvnw --no-transfer-progress -pl examples/webapp -am test
 ```
 
-The project targets Java 17 or newer, uses j2html 1.6.0, and currently manages Spring Boot 4.0.7 through the `spring.boot.version` property in the root POM.
+The project targets Java 21 or newer, uses j2html 1.6.0, and currently manages Spring Boot 4.0.7 through the `spring.boot.version` property in the root POM.
 
 # Build and release
 
-JDK 17 or newer is required to build and test this repository.
+JDK 21 or newer is required to build and test this repository. **Java 17 is no longer supported**: artifacts are compiled for Java 21 and will not run on Java 17.
 
 ```bash
 ./mvnw --no-transfer-progress test

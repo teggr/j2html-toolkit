@@ -32,7 +32,7 @@ The workflow does not create a GitHub Release or push a version change if Maven 
 
 ## Build requirements
 
-JDK 17 or newer is required to build, test, and publish this repository.
+JDK 21 or newer is required to build, test, and publish this repository. Java 17 compatibility was dropped when the baseline moved to Java 21.
 
 ## Maintenance
 
