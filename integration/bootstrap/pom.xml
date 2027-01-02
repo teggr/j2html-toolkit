@@ -47,7 +47,7 @@
             <plugin>
                 <groupId>org.codehaus.mojo</groupId>
                 <artifactId>exec-maven-plugin</artifactId>
-                <version>3.1.0</version>
+                <version>3.8.0</version>
                 <configuration>
                     <mainClass>io.github.teggr.j2html.tools.ExtractCssClassesToJava</mainClass>
                     <arguments>
@@ -67,7 +67,7 @@
                     <dependency>
                         <groupId>org.slf4j</groupId>
                         <artifactId>slf4j-nop</artifactId>
-                        <version>2.0.16</version>
+                        <version>2.0.20</version>
                     </dependency>
                 </dependencies>
             </plugin>
