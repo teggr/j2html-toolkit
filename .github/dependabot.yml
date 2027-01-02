@@ -8,6 +8,10 @@ updates:
       time: "06:00"
       timezone: Etc/UTC
     open-pull-requests-limit: 5
+    ignore:
+      # classgraph 6+ is compiled for Java 25; project baseline is Java 21
+      - dependency-name: "io.github.classgraph:classgraph"
+        update-types: ["version-update:semver-major"]
     groups:
       maven-minor-patch:
         applies-to: version-updates
